@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Базовый стиль Spotify-клона */
+body {
+    background-color: #121212; 
+    color: #FFFFFF; 
+    margin: 0;
+}
